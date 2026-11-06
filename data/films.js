@@ -17,7 +17,7 @@ const FILMS =
 	],
 	['Tactile Light Diary', '2025', '6', '8mm', 
 		'Touch replicated through audiovisual means.<br>Fabric structures exposed and magnified.<br>Textiles dance over microphone and screen.<br>Images burst to the forefront.<br>First a beach, then an unclean pool.<br>Summer slips into fall.<br>Details are forgotten or misremembered.<br>The retained memory of tactile objects.',
-		[['Engauge Experimental Film Festival','Nov. 2026 (Upcoming)','Seattle, WA'],['Bideodromo Experimental Film and Video Festival','Oct. 21, 2026','Bilbao, ES'],['Fluxus Experimental Film Festival', 'Sep. 18, 2026','Hamilton, ON'],['Digerati Experimental Media Festival *','Sep. - Dec. 2026','Denver, CO'],['Super Off','July 23, 2026','São Paulo, BR'],['Montreal Underground Film Festival','May 16, 2026','Montreal, QC'],['the8fest','Nov. 29, 2025','Toronto, ON'],['Écran Libre New Media Festival','Nov. 22 2025','Chelsea, QC']],
+		[['Engauge Experimental Film Festival','Nov. 4, 2026','Seattle, WA'],['Bideodromo Experimental Film and Video Festival','Oct. 21, 2026','Bilbao, ES'],['Fluxus Experimental Film Festival', 'Sep. 18, 2026','Hamilton, ON'],['Digerati Experimental Media Festival *','Sep. - Dec. 2026','Denver, CO'],['Super Off','July 23, 2026','São Paulo, BR'],['Montreal Underground Film Festival','May 16, 2026','Montreal, QC'],['the8fest','Nov. 29, 2025','Toronto, ON'],['Écran Libre New Media Festival','Nov. 22 2025','Chelsea, QC']],
 		["* Screening on Denver Theatre District's public LED screen in a looped program for a 90 day period"],
 		['https://player.vimeo.com/video/1158925433?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479','360','360'],
 		['https://drive.google.com/thumbnail?id=1k9uMA8NTJh5PkhB_oG_M8jMDHVU0G6pv&sz=w1000'],
