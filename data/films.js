@@ -9,7 +9,7 @@ const FILMS =
 	],
 	['Heaven (Extended)', '2025', '37', 'S8mm', 
 		'In the late 18th century, German Mennonites moved north en masse from Pennsylvania and settled along the Grand River on traditional Chonnonton, Anishinaabeg, and Haudenosaunee territories. The reverberations of this colonial migration are still felt by the people living and working on the land today. A people implicated in and perpetuating a centuries long system of suffering, violence, and theft.<br><br>Heaven (Extended) is comprised of ten 1-shot Super 8 rolls and presented with an asynchronous audio track.',
-		[['Beijing International Short Film Festival', 'Dec. 2026', 'Beijing, CN'],['the8fest', 'Sep. 20, 2026','Toronto, ON']],
+		[['Beijing International Short Film Festival', 'Dec. 16, 2026', 'Beijing, CN'],['the8fest', 'Sep. 20, 2026','Toronto, ON']],
 		null,
 		['https://player.vimeo.com/video/1252083334?autopause=0&amp;player_id=0&amp;app_id=58479', '480', '360'],
 		['https://drive.google.com/thumbnail?id=1FopmqJqqIsymkOSW_ZLkgrxESMYaD_j3&sz=w1000'],
